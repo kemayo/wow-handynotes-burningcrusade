@@ -13,4 +13,5 @@
 
 handler\handler.xml
 
+constants.lua
 burningcrusade.lua
